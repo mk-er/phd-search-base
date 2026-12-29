@@ -1,0 +1,13 @@
+{
+  "name": "Rowan Pellwick",
+  "group": "Folding Group",
+  "university": "University of Harrowmere",
+  "region": "gb-harrowmere",
+  "fit": {"ada": {"grade": 4, "why": "Watches proteins fold one by one. Simulations are done by another group."}},
+  "accepts_students": "yes",
+  "accepts_evidence": "A note on the home page asks for applications until March.",
+  "themes": ["protein folding", "optical tweezers"],
+  "links": [{"title": "Group page", "url": "https://example.org/gb-harrowmere"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

@@ -1,0 +1,553 @@
+{
+ "_saved": "28 December 2026 from https://api.hr-manager.net/jobportal.svc/statensrekrutteringsloesning_tr/positionlist/json/?mediaId=4918&take=500 ; cut down to 4 posts, without the contact persons",
+ "CustomerAlias": "statensrekrutteringsloesning_tr",
+ "CustomerName": "Statens Rekrutteringsløsning",
+ "TransactionStatus": {
+  "Description": "The operation completed successfully.",
+  "StatusCode": 0
+ },
+ "Items": [
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=169159&DepartmentId=19931&MediaId=4918",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=169159&DepartmentId=19931&MediaId=4918",
+   "ApplicationDue": "/Date(1802213999000+0100)/",
+   "Department": {
+    "Address": "Blegdamsvej 3B",
+    "City": "København N",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 19931,
+    "Name": "Campusadministration Nørre",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2200"
+   },
+   "DepartmentTree": {
+    "Address": "",
+    "City": "",
+    "Country": "",
+    "County": "",
+    "DeepPositionCount": 4,
+    "Id": 18956,
+    "Name": "Statens Rekrutteringsløsning",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [
+     {
+      "Address": "",
+      "City": "",
+      "Country": "",
+      "County": "",
+      "DeepPositionCount": 3,
+      "Id": 19014,
+      "Name": "§19 UFM (UNI) - Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "POBox": "",
+      "PositionCount": 1,
+      "SubItems": [
+       {
+        "Address": "Nørregade 10",
+        "City": "København K",
+        "Country": "Danmark",
+        "County": "Region Hovedstaden",
+        "DeepPositionCount": 2,
+        "Id": 19064,
+        "Name": "Københavns Universitet (KU SRL)",
+        "POBox": "PO Box 2177",
+        "PositionCount": 1,
+        "SubItems": [
+         {
+          "Address": "Blegdamsvej 3B",
+          "City": "København N",
+          "Country": "Danmark",
+          "County": "",
+          "DeepPositionCount": 1,
+          "Id": 19931,
+          "Name": "Campusadministration Nørre",
+          "POBox": "",
+          "PositionCount": 1,
+          "SubItems": [],
+          "Zip": "2200"
+         }
+        ],
+        "Zip": "1165"
+       }
+      ],
+      "Zip": ""
+     }
+    ],
+    "Zip": ""
+   },
+   "Id": 169159,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    },
+    {
+     "Code": "da",
+     "IsDefault": false,
+     "IsoCode": "da-DK"
+    }
+   ],
+   "Name": "14 postdoctoral fellowships to the BRIDGE – Translational Excellence Programme",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 19725,
+    "Name": "Videnskabelige stillinger",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19725,
+     "Name": "Videnskabelige stillinger",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 19713,
+    "Name": "Det Natur- og Biovidenskabelige Fakultet",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19713,
+     "Name": "Det Natur- og Biovidenskabelige Fakultet",
+     "PositionCount": 1,
+     "SubItems": []
+    },
+    {
+     "DeepPositionCount": 1,
+     "Id": 19715,
+     "Name": "Det Sundhedsvidenskabelige Fakultet",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1790081378000+0200)/",
+   "StartDate": "/Date(1819749600000+0200)/",
+   "StartDateASAP": false,
+   "WorkPlace": "University of Copenhagen"
+  },
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=174455&DepartmentId=19992&MediaId=4918",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=174455&DepartmentId=19992&MediaId=4918",
+   "ApplicationDue": "/Date(1799621999000+0100)/",
+   "Department": {
+    "Address": "Blegdamsvej 3",
+    "City": "København N.",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 19992,
+    "Name": "Biomedicinsk Institut",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2200"
+   },
+   "DepartmentTree": {
+    "Address": "",
+    "City": "",
+    "Country": "",
+    "County": "",
+    "DeepPositionCount": 5,
+    "Id": 18956,
+    "Name": "Statens Rekrutteringsløsning",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [
+     {
+      "Address": "",
+      "City": "",
+      "Country": "",
+      "County": "",
+      "DeepPositionCount": 4,
+      "Id": 19014,
+      "Name": "§19 UFM (UNI) - Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "POBox": "",
+      "PositionCount": 1,
+      "SubItems": [
+       {
+        "Address": "Nørregade 10",
+        "City": "København K",
+        "Country": "Danmark",
+        "County": "Region Hovedstaden",
+        "DeepPositionCount": 3,
+        "Id": 19064,
+        "Name": "Københavns Universitet (KU SRL)",
+        "POBox": "PO Box 2177",
+        "PositionCount": 1,
+        "SubItems": [
+         {
+          "Address": "Blegdamsvej 3B",
+          "City": "København N",
+          "Country": "Danmark",
+          "County": "",
+          "DeepPositionCount": 2,
+          "Id": 19931,
+          "Name": "Campusadministration Nørre",
+          "POBox": "",
+          "PositionCount": 1,
+          "SubItems": [
+           {
+            "Address": "Blegdamsvej 3",
+            "City": "København N.",
+            "Country": "Danmark",
+            "County": "",
+            "DeepPositionCount": 1,
+            "Id": 19992,
+            "Name": "Biomedicinsk Institut",
+            "POBox": "",
+            "PositionCount": 1,
+            "SubItems": [],
+            "Zip": "2200"
+           }
+          ],
+          "Zip": "2200"
+         }
+        ],
+        "Zip": "1165"
+       }
+      ],
+      "Zip": ""
+     }
+    ],
+    "Zip": ""
+   },
+   "Id": 174455,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    },
+    {
+     "Code": "da",
+     "IsDefault": false,
+     "IsoCode": "da-DK"
+    }
+   ],
+   "Name": "PhD Fellow in Spatial Proteomics and Cardiac Disease Mechanisms",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 19727,
+    "Name": "Ph.d.-stillinger",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19727,
+     "Name": "Ph.d.-stillinger",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 19715,
+    "Name": "Det Sundhedsvidenskabelige Fakultet",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19715,
+     "Name": "Det Sundhedsvidenskabelige Fakultet",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1796203415000+0100)/",
+   "StartDate": "/Date(1805065200000+0100)/",
+   "StartDateASAP": false,
+   "WorkPlace": "Department of Biomedical Sciences"
+  },
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175687&DepartmentId=19984&MediaId=4918",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175687&DepartmentId=19984&MediaId=4918",
+   "ApplicationDue": "/Date(1799621999000+0100)/",
+   "Department": {
+    "Address": "Universitetsparken 5",
+    "City": "København Ø",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 19984,
+    "Name": "Kemisk Institut",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2100"
+   },
+   "DepartmentTree": {
+    "Address": "",
+    "City": "",
+    "Country": "",
+    "County": "",
+    "DeepPositionCount": 5,
+    "Id": 18956,
+    "Name": "Statens Rekrutteringsløsning",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [
+     {
+      "Address": "",
+      "City": "",
+      "Country": "",
+      "County": "",
+      "DeepPositionCount": 4,
+      "Id": 19014,
+      "Name": "§19 UFM (UNI) - Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "POBox": "",
+      "PositionCount": 1,
+      "SubItems": [
+       {
+        "Address": "Nørregade 10",
+        "City": "København K",
+        "Country": "Danmark",
+        "County": "Region Hovedstaden",
+        "DeepPositionCount": 3,
+        "Id": 19064,
+        "Name": "Københavns Universitet (KU SRL)",
+        "POBox": "PO Box 2177",
+        "PositionCount": 1,
+        "SubItems": [
+         {
+          "Address": "Blegdamsvej 3B",
+          "City": "København N",
+          "Country": "Danmark",
+          "County": "",
+          "DeepPositionCount": 2,
+          "Id": 19931,
+          "Name": "Campusadministration Nørre",
+          "POBox": "",
+          "PositionCount": 1,
+          "SubItems": [
+           {
+            "Address": "Universitetsparken 5",
+            "City": "København Ø",
+            "Country": "Danmark",
+            "County": "",
+            "DeepPositionCount": 1,
+            "Id": 19984,
+            "Name": "Kemisk Institut",
+            "POBox": "",
+            "PositionCount": 1,
+            "SubItems": [],
+            "Zip": "2100"
+           }
+          ],
+          "Zip": "2200"
+         }
+        ],
+        "Zip": "1165"
+       }
+      ],
+      "Zip": ""
+     }
+    ],
+    "Zip": ""
+   },
+   "Id": 175687,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    }
+   ],
+   "Name": "PhD fellowship in Biological Inorganic Chemistry and Nanoscience",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 19725,
+    "Name": "Videnskabelige stillinger",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19725,
+     "Name": "Videnskabelige stillinger",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 19713,
+    "Name": "Det Natur- og Biovidenskabelige Fakultet",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19713,
+     "Name": "Det Natur- og Biovidenskabelige Fakultet",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1797433420000+0100)/",
+   "StartDate": "/Date(1806530400000+0200)/",
+   "StartDateASAP": false,
+   "WorkPlace": "Department of Chemistry"
+  },
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=174264&DepartmentId=19969&MediaId=4918",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=174264&DepartmentId=19969&MediaId=4918",
+   "ApplicationDue": "/Date(1800485999000+0100)/",
+   "Department": {
+    "Address": "Øster Farimagsgade 5, Bygning 26",
+    "City": "København K",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 19969,
+    "Name": "Økonomisk Institut",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "1353"
+   },
+   "DepartmentTree": {
+    "Address": "",
+    "City": "",
+    "Country": "",
+    "County": "",
+    "DeepPositionCount": 5,
+    "Id": 18956,
+    "Name": "Statens Rekrutteringsløsning",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [
+     {
+      "Address": "",
+      "City": "",
+      "Country": "",
+      "County": "",
+      "DeepPositionCount": 4,
+      "Id": 19014,
+      "Name": "§19 UFM (UNI) - Forsknings-, Uddannelses- og Digitaliseringsministeriet",
+      "POBox": "",
+      "PositionCount": 1,
+      "SubItems": [
+       {
+        "Address": "Nørregade 10",
+        "City": "København K",
+        "Country": "Danmark",
+        "County": "Region Hovedstaden",
+        "DeepPositionCount": 3,
+        "Id": 19064,
+        "Name": "Københavns Universitet (KU SRL)",
+        "POBox": "PO Box 2177",
+        "PositionCount": 1,
+        "SubItems": [
+         {
+          "Address": "Karen Blixens Plads 8",
+          "City": "København S",
+          "Country": "Danmark",
+          "County": "",
+          "DeepPositionCount": 2,
+          "Id": 19932,
+          "Name": "Campusadministration Søndre ",
+          "POBox": "",
+          "PositionCount": 1,
+          "SubItems": [
+           {
+            "Address": "Øster Farimagsgade 5, Bygning 26",
+            "City": "København K",
+            "Country": "Danmark",
+            "County": "",
+            "DeepPositionCount": 1,
+            "Id": 19969,
+            "Name": "Økonomisk Institut",
+            "POBox": "",
+            "PositionCount": 1,
+            "SubItems": [],
+            "Zip": "1353"
+           }
+          ],
+          "Zip": "2300"
+         }
+        ],
+        "Zip": "1165"
+       }
+      ],
+      "Zip": ""
+     }
+    ],
+    "Zip": ""
+   },
+   "Id": 174264,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    }
+   ],
+   "Name": "PhD scholarship in “Marriage Market Matching and Labor Market Inequality”, University of Copenhagen (UCPH)",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 19725,
+    "Name": "Videnskabelige stillinger",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19725,
+     "Name": "Videnskabelige stillinger",
+     "PositionCount": 1,
+     "SubItems": []
+    },
+    {
+     "DeepPositionCount": 1,
+     "Id": 19727,
+     "Name": "Ph.d.-stillinger",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 19714,
+    "Name": "Det Samfundsvidenskabelige Fakultet",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19714,
+     "Name": "Det Samfundsvidenskabelige Fakultet",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1796141647000+0100)/",
+   "StartDate": "/Date(1819749600000+0200)/",
+   "StartDateASAP": false,
+   "WorkPlace": "Department of Economics"
+  }
+ ],
+ "PositionCountCustomer": 93,
+ "PositionCountList": 93,
+ "PositionCountSearch": 93,
+ "PositionCountSkipped": 0
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Falkenquell",
+  "country": "Austria",
+  "currency": "EUR",
+  "status": "chosen",
+  "why": "A group with its own electron microscopes that fits Ada well, below the mountains.",
+  "cities": ["Falkenquell"],
+  "universities": [
+    {
+      "name": "University of Falkenquell",
+      "aliases": ["University of Falkenquell", "Universität Falkenquell"],
+      "cities": ["Falkenquell"],
+      "departments": {"ada": ["Institute of Biophysics"], "bo": ["Institute of Timber Construction"]},
+      "readers": ["euraxess"],
+      "pay": {"net_per_month": 1930, "once_a_year": 3840, "year": 2027, "duration_years": 4, "basis": "collective agreement, 30 hours a week; the extra payments are the 13th and 14th salary", "certainty": "official", "sources": ["s1"]},
+      "commute": {"minutes": 20, "mode": "tram", "parts": {"walking": 5, "public transport": 15}, "from": "Unterfeld", "sources": ["s2"]}
+    }
+  ],
+  "homes": [{"what": "2 rooms, 52 m², Unterfeld", "cost_per_month": 1150, "fits": true, "note": "listing of 11 January 2027", "sources": ["s3"]}],
+  "costs_per_month": [
+    {"what": "Food", "amount": 700, "sources": ["s4"]},
+    {"what": "Transport", "amount": 110, "sources": ["s2"]},
+    {"what": "Electricity, internet and phones", "amount": 210, "sources": ["s4"]},
+    {"what": "Everything else", "amount": 480, "certainty": "estimate", "sources": ["s4"]}
+  ],
+  "once": [
+    {"what": "Deposit for the home", "amount": 3450, "note": "three months of rent", "sources": ["s3"]},
+    {"what": "Permits for two", "amount": 320, "sources": ["s5"]},
+    {"what": "Trains and boxes", "amount": 700, "sources": ["s2"]}
+  ],
+  "permit": {"possible": "yes", "text": "A residence permit for researchers for each of the two.", "sources": ["s5"]},
+  "topics": {
+    "nature": {"verdict": "good", "text": "Three lakes with canoes at 15 minutes by bus.", "sources": ["s6"]},
+    "language": {"verdict": "bad", "text": "Doctors, shops and offices expect German.", "sources": ["s6"]},
+    "winter": {"verdict": "ok", "text": "Over eight hours of daylight in December, often with sun.", "sources": ["s6"]}
+  },
+  "rates": {"EUR": 1},
+  "unknown": [],
+  "sources": [
+    {"id": "s1", "title": "Pay of doctoral students 2027", "url": "https://example.org/pay", "read": "2027-01-11"},
+    {"id": "s2", "title": "Journey planner", "url": "https://example.org/travel", "read": "2027-01-11"},
+    {"id": "s3", "title": "Homes to rent", "url": "https://example.org/homes", "read": "2027-01-11"},
+    {"id": "s4", "title": "Reference budget 2027", "url": "https://example.org/budget", "read": "2027-01-11"},
+    {"id": "s5", "title": "Immigration office", "url": "https://example.org/permit", "read": "2027-01-11"},
+    {"id": "s6", "title": "City guide", "url": "https://example.org/city", "read": "2027-01-11"}
+  ],
+  "checked": "2027-01-11"
+}

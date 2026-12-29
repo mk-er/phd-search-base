@@ -1,0 +1,11 @@
+{
+  "name": "Zilverdam",
+  "country": "Netherlands",
+  "currency": "EUR",
+  "status": "found",
+  "why": "One laboratory that studies how things fold and break, from proteins to steel, so it could suit both.",
+  "money_hint": "A doctoral salary there is about 2,400 EUR after tax, and a small flat costs about 1,300 EUR.",
+  "cities": ["Zilverdam"],
+  "universities": [{"name": "Zilverdam University of Technology", "aliases": ["Zilverdam University of Technology", "TU Zilverdam"], "cities": ["Zilverdam"], "departments": {}, "readers": ["academictransfer_nl"]}],
+  "checked": "2027-01-08"
+}

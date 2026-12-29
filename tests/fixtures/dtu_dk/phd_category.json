@@ -1,0 +1,101 @@
+{
+ "_saved": "28 December 2026, cut down to a few posts; TotalJobsCount changed to fit",
+ "items": [
+  {
+   "SearchId": 1,
+   "UseExactKeywordFlag": false,
+   "ExecuteSpellCheckFlag": true,
+   "Radius": 0,
+   "RadiusUnit": "MI",
+   "SelectedCategoriesFacet": "300000003514094",
+   "Facets": "CATEGORIES;ORGANIZATIONS",
+   "Offset": 0,
+   "Limit": 200,
+   "SortBy": "POSTING_DATES_DESC",
+   "TotalJobsCount": 3,
+   "SiteNumber": "CX_1",
+   "requisitionList": [
+    {
+     "Id": "8893",
+     "Title": "PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven Systems - DTU Wind",
+     "PostedDate": "2026-12-23",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283235,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003717784,
+     "ShortDescriptionStr": "Teach motor drives to offer their own flexibility to the grid! Three ERC-funded PhDs at DTU: develop machine learning and run it on DSPs and drives in our lab, with research stays at Princeton, NUS or ETH Zurich possible.",
+     "PrimaryLocation": "Kgs. Lyngby, Denmark",
+     "Distance": 1797984000000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 7.149503707885742
+    },
+    {
+     "Id": "8868",
+     "Title": "PhD scholarship in Context-Aware AI for Identifying Traveller Behaviour - DTU Management",
+     "PostedDate": "2026-12-17",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283235,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003724317,
+     "ShortDescriptionStr": "Are you passionate about AI and transport? As a PhD student at DTU Management, you will use large language models to identify traveller behaviour from GPS data, developing context-aware, privacy-conscious methods that make travel surveys smarter and less burdensome.",
+     "PrimaryLocation": "Kgs. Lyngby, Denmark",
+     "Distance": 1797465600000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 4.149503707885742
+    },
+    {
+     "Id": "8834",
+     "Title": "PhD scholarship in training and feedback for myoelectric prosthetics - DTU Engineering Technology",
+     "PostedDate": "2026-12-14",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283233,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003718076,
+     "ShortDescriptionStr": "Conduct research in feedback for user training in prosthetic hands delivered in mixed reality. Evaluate your findings in patient population and work closely with international clinical partners.",
+     "PrimaryLocation": "Ballerup, Denmark",
+     "Distance": 1797206400000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 4.149503707885742
+    }
+   ],
+   "categoriesFacet": [
+    {
+     "Id": 300000003514094,
+     "Name": "Phd",
+     "TotalCount": 36
+    }
+   ],
+   "organizationsFacet": [
+    {
+     "Id": 300000003717784,
+     "Name": "DTU Wind",
+     "TotalCount": 3
+    },
+    {
+     "Id": 300000003724317,
+     "Name": "DTU Management",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000003718076,
+     "Name": "DTU Engineering Technology",
+     "TotalCount": 1
+    }
+   ]
+  }
+ ],
+ "count": 1,
+ "hasMore": false
+}

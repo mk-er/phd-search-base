@@ -1,0 +1,13 @@
+{
+  "name": "Noor Castellane",
+  "group": "Protein Motion Lab",
+  "university": "LKT - Lakemouth University of Technology",
+  "region": "ca-lakemouth",
+  "fit": {"ada": {"grade": 5, "why": "Single membrane proteins under the microscope, each compared with a simulation of the same movement."}},
+  "accepts_students": "yes",
+  "accepts_evidence": "The group page announces two places for autumn 2027.",
+  "themes": ["single-molecule microscopy", "molecular dynamics"],
+  "links": [{"title": "Group page", "url": "https://example.org/ca-lakemouth"}],
+  "depth": "deep",
+  "checked": "2027-01-08"
+}

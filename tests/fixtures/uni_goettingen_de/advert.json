@@ -1,0 +1,44 @@
+{
+ "ID": "76778",
+ "OBMaktive": "true",
+ "PDFaktive": "true",
+ "Title": "Doctoral Researcher (PhD) in Low-temperature Silicon Isotope Geochemistry (all genders welcome)",
+ "TitleEng": "Doctoral Researcher (PhD) in Low-temperature Silicon Isotope Geochemistry (all genders welcome)",
+ "Description": "At the University of Göttingen, there is a position as<div style='text-align: center;' >Doctoral Researcher (PhD) in Low-temperature Silicon Isotope Geochemistry (all genders welcome)<br>Entgeltgruppe 13 TV-L/75%</div>to be filled. Starting date is 3/1/2027. The position is limited to 28.02.2030.<br /><br />You measure silicon isotope ratios in old sea water.<br />\n&nbsp;<br />\n<strong>What We Offer</strong><br />\n<!--[if !supportLists]-->&middot;&nbsp;&nbsp;<!--[endif]-->The opportunity to pursue a doctoral degree<br />\n<br />Contact Prof. Dr. Max Beispiel at <a href=\"mailto:erika.mustermann@example.org\">erika.mustermann@example.org</a>, Tel. +49 551 000000.",
+ "onlyEnglishApplication": [
+  "True",
+  "True"
+ ],
+ "DescriptionEng": "At the University of Göttingen, there is a position as<div style='text-align: center;' >Doctoral Researcher (PhD) in Low-temperature Silicon Isotope Geochemistry (all genders welcome)<br>Entgeltgruppe 13 TV-L/75%</div>to be filled. Starting date is 3/1/2027. The position is limited to 28.02.2030.<br /><br />You measure silicon isotope ratios in old sea water.<br />\n&nbsp;<br />\n<strong>What We Offer</strong><br />\n<!--[if !supportLists]-->&middot;&nbsp;&nbsp;<!--[endif]-->The opportunity to pursue a doctoral degree<br />\n<br />Contact Prof. Dr. Max Beispiel at <a href=\"mailto:erika.mustermann@example.org\">erika.mustermann@example.org</a>, Tel. +49 551 000000.",
+ "Url": "http://obp.uni-goettingen.de/de-de/OBF/Index/76778",
+ "UrlEng": "http://obp.uni-goettingen.de/en-us/OBF/Index/76778",
+ "Jobsize": "Teilzeit",
+ "IsNextPossibleDate": "false",
+ "CastDate": "01.03.2027",
+ "ApplicationDeadline": "03.01.2027",
+ "Grade": "Entgeltgruppe 13 TV-L",
+ "TimeLimit": "befristet bis 28.02.2030",
+ "TimeLimitEng": "limited to 28.02.2030",
+ "ApplicationGroup": "Wissenschaftliche Dienste / Mitarbeiter",
+ "PDFLink": "/en-US/Stellen/StellenDruck/76778",
+ "PDFLinkEng": "/en-US/Stellen/StellenDruck/76778",
+ "ApplicationText": "",
+ "ApplicationTextEng": "",
+ "interneStelle": "False",
+ "Facilitie": {
+  "Id": "5406",
+  "Designation": "Göttinger Zentrum für Geowissenschaften -Abt.7-Sedimentologie-Umweltgeologie",
+  "Description": "",
+  "ZIP": "37077",
+  "Loaction": "Göttingen",
+  "Street": "Goldschmidtstraße 3",
+  "Tel": "",
+  "EMail": ""
+ },
+ "ContactPerson": {
+  "FirstName": "Erika",
+  "LastName": "Mustermann",
+  "EMail": "erika.mustermann@example.org",
+  "Phone": "+49 551 000000"
+ }
+}

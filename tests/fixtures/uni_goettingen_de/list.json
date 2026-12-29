@@ -1,0 +1,110 @@
+{
+ "total": 8,
+ "totalNotFiltered": 8,
+ "rows": [
+  {
+   "id": "76771",
+   "titel": "<a>Organisationsentwickler*in (w/m/d)<a>",
+   "titelEng": "<a>Organisationsentwickler*in (w/m/d)<a>",
+   "institut": "</a>Abteilung Personaladministration und -entwicklung",
+   "besoldGrp": "13 TV-L",
+   "frist": "08.01.2027",
+   "besetngsDatum": "15.03.2027",
+   "IsNextPossibleDate": false,
+   "arbeitszeit": "Vollzeit",
+   "dauer": "befristet f&#252;r die Dauer von 2 Jahren",
+   "dauerEng": "befristet f&#252;r die Dauer von 2 Jahren"
+  },
+  {
+   "id": "76778",
+   "titel": "<a>Doctoral Researcher (PhD) in Low-temperature Silicon Isotope Geochemistry (all genders welcome)<a>",
+   "titelEng": "<a>Doctoral Researcher (PhD) in Low-temperature Silicon Isotope Geochemistry (all genders welcome)<a>",
+   "institut": "</a>Göttinger Zentrum für Geowissenschaften -Abt.7-Sedimentologie-Umweltgeologie",
+   "besoldGrp": "13 TV-L",
+   "frist": "03.01.2027",
+   "besetngsDatum": "01.03.2027",
+   "IsNextPossibleDate": false,
+   "arbeitszeit": "Teilzeit",
+   "dauer": "befristet bis 28.02.2030",
+   "dauerEng": "limited to 28.02.2030"
+  },
+  {
+   "id": "76802",
+   "titel": "<a>wissenschaftliche*r Mitarbeiter*in (w/m/d)<a>",
+   "titelEng": "<a>Senior Scientist/Lecturer (all genders welcome)<a>",
+   "institut": "</a>Abt. für Forstbotanik und Baumphysiologie",
+   "besoldGrp": "13 TV-L",
+   "frist": "03.01.2027",
+   "besetngsDatum": "29.12.2026",
+   "IsNextPossibleDate": true,
+   "arbeitszeit": "Teilzeit",
+   "dauer": "unbefristet",
+   "dauerEng": "permanent"
+  },
+  {
+   "id": "76805",
+   "titel": "<a>Besch&#228;ftigte*r im Verwaltungsdienst (w/m/d)<a>",
+   "titelEng": "<a>Besch&#228;ftigte*r im Verwaltungsdienst (w/m/d)<a>",
+   "institut": "</a>DNPW - Abt. Zuchtmethodik der Pflanze",
+   "besoldGrp": "9a TV-L",
+   "frist": "10.01.2027",
+   "besetngsDatum": "29.12.2026",
+   "IsNextPossibleDate": true,
+   "arbeitszeit": "Teilzeit",
+   "dauer": "unbefristet",
+   "dauerEng": "unlimited"
+  },
+  {
+   "id": "76839",
+   "titel": "<a>wissenschaftliche*r Mitarbeiter*in (w/m/d)<a>",
+   "titelEng": "<a>Research assistant (all genders welcome)<a>",
+   "institut": "</a>Mathematisches Institut",
+   "besoldGrp": "13 TV-L",
+   "frist": "29.01.2027",
+   "besetngsDatum": "01.04.2027",
+   "IsNextPossibleDate": false,
+   "arbeitszeit": "Teilzeit",
+   "dauer": "befristet auf drei Jahre",
+   "dauerEng": "limited to three years"
+  },
+  {
+   "id": "76853",
+   "titel": "<a>Postdoctoral Position in Inverse Problems (all genders welcome)<a>",
+   "titelEng": "<a>Postdoctoral Position in Inverse Problems (all genders welcome)<a>",
+   "institut": "</a>Institut für Numerische und Angewandte Mathematik",
+   "besoldGrp": "13 TV-L",
+   "frist": "17.02.2027",
+   "besetngsDatum": "01.04.2027",
+   "IsNextPossibleDate": false,
+   "arbeitszeit": "Vollzeit",
+   "dauer": "befristet auf 2 Jahre",
+   "dauerEng": "limited to 2 years"
+  },
+  {
+   "id": "2848",
+   "titel": "<a>PhD or postdoctoral researcher positions (all genders welcome)<a>",
+   "titelEng": "<a>PhD or postdoctoral researcher positions (all genders welcome)<a>",
+   "institut": "</a>Institute of Computer Science",
+   "besoldGrp": "14 TV-L",
+   "frist": "31.12.9999",
+   "besetngsDatum": "29.12.2026",
+   "IsNextPossibleDate": true,
+   "arbeitszeit": "Vollzeit",
+   "dauer": "initially for three years, with the possibility of extension",
+   "dauerEng": "initially for three years, with the possibility of extension"
+  },
+  {
+   "id": "3441",
+   "titel": "<a>PhD Students (f/m/d)<a>",
+   "titelEng": "<a>PhD Students (f/m/d)<a>",
+   "institut": "</a>Max Planck Institute for Multidisciplinary Sciences",
+   "besoldGrp": "TV-L",
+   "frist": "15.01.2027",
+   "besetngsDatum": "29.12.2026",
+   "IsNextPossibleDate": true,
+   "arbeitszeit": "Teilzeit",
+   "dauer": "Unbefristet",
+   "dauerEng": "Unlimited"
+  }
+ ]
+}

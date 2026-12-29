@@ -1,0 +1,13 @@
+{
+  "name": "Sten Tallmo",
+  "group": "Drug Target Group",
+  "university": "Lingonfors University",
+  "region": "se-lingonfors",
+  "fit": {"ada": {"grade": 2, "why": "Membrane proteins, but the work is drug screening for a company, which Ada does not want."}},
+  "accepts_students": "no",
+  "accepts_evidence": "The home page says that there are no places before 2029.",
+  "themes": ["drug screening"],
+  "links": [{"title": "Group page", "url": "https://example.org/se-lingonfors"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

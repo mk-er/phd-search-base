@@ -1,0 +1,5 @@
+# Agents' search tools (ripgrep) skip these. To search them, name the file itself or use `rg --no-ignore`.
+data/watch/state.json
+data/posts/skipped/
+results/*.html
+tests/fixtures/

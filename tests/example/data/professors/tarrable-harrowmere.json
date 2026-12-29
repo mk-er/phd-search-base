@@ -1,0 +1,13 @@
+{
+  "name": "Imogen Tarrable",
+  "group": "Fatigue and Fracture Group",
+  "university": "University of Harrowmere",
+  "region": "gb-harrowmere",
+  "fit": {"bo": {"grade": 5, "why": "Finds cracks in old bridges from the way they shake. This is Bo's main question."}},
+  "accepts_students": "unknown",
+  "accepts_evidence": "The group page is from 2025.",
+  "themes": ["fatigue", "fracture mechanics", "structural health monitoring"],
+  "links": [{"title": "Group page", "url": "https://example.org/gb-harrowmere"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

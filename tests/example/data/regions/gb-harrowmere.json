@@ -1,0 +1,58 @@
+{
+  "name": "Harrowmere",
+  "country": "United Kingdom",
+  "currency": "GBP",
+  "status": "chosen",
+  "why": "A strong group for each of the two, in the same small university city.",
+  "cities": ["Harrowmere"],
+  "universities": [
+    {
+      "name": "University of Harrowmere",
+      "aliases": ["University of Harrowmere", "UoH"],
+      "cities": ["Harrowmere"],
+      "departments": {"ada": ["School of Life Sciences"], "bo": ["School of Engineering"]},
+      "readers": [],
+      "pay": {"net_per_month": 1800, "year": 2027, "duration_years": 3.5, "basis": "doctoral stipend, free of tax", "certainty": "official", "sources": ["s1"]},
+      "commute": {"minutes": 18, "mode": "bicycle", "from": "Millgate", "sources": ["s2"]}
+    },
+    {
+      "name": "Harrowmere College of Building",
+      "aliases": ["Harrowmere College of Building", "HCB"],
+      "cities": ["Harrowmere"],
+      "departments": {"bo": ["Timber Group"]},
+      "readers": [],
+      "pay": {"net_per_month": 1700, "year": 2027, "duration_years": 3, "basis": "adverts of 2026 with a raise of 3 %", "certainty": "estimate", "sources": ["s1"]},
+      "commute": {"minutes": 30, "mode": "bus", "parts": {"walking": 8, "public transport": 22}, "from": "Millgate", "sources": ["s2"]}
+    }
+  ],
+  "homes": [{"what": "2 rooms, 50 m², Millgate", "cost_per_month": 2150, "fits": true, "note": "listing of 12 January 2027", "sources": ["s3"]}],
+  "costs_per_month": [
+    {"what": "Food", "amount": 520, "sources": ["s4"]},
+    {"what": "Transport", "amount": 240, "sources": ["s2"]},
+    {"what": "Electricity, internet and phones", "amount": 210, "sources": ["s4"]},
+    {"what": "Council tax", "amount": 0, "note": "students do not pay it", "sources": ["s4"]},
+    {"what": "Everything else", "amount": 380, "sources": ["s4"]}
+  ],
+  "once": [
+    {"what": "Deposit for the home", "amount": 2150, "sources": ["s3"]},
+    {"what": "Visas for two", "amount": 1050, "sources": ["s5"]},
+    {"what": "Trains and boxes", "amount": 600, "sources": ["s2"]}
+  ],
+  "permit": {"possible": "yes", "text": "A student visa for each of the two. It takes about three weeks.", "sources": ["s5"]},
+  "topics": {
+    "nature": {"verdict": "ok", "text": "One lake with canoes at 40 minutes by train.", "sources": ["s6"]},
+    "language": {"verdict": "good", "text": "English is the language of the country.", "sources": []},
+    "winter": {"verdict": "ok", "text": "About eight hours of daylight in December.", "sources": ["s6"]}
+  },
+  "rates": {"GBP": 1, "EUR": 0.86},
+  "unknown": ["Whether the stipend rises each year"],
+  "sources": [
+    {"id": "s1", "title": "Pay of doctoral students 2027", "url": "https://example.org/pay", "read": "2027-01-12"},
+    {"id": "s2", "title": "Journey planner", "url": "https://example.org/travel", "read": "2027-01-12"},
+    {"id": "s3", "title": "Homes to rent", "url": "https://example.org/homes", "read": "2027-01-12"},
+    {"id": "s4", "title": "Reference budget 2027", "url": "https://example.org/budget", "read": "2027-01-12"},
+    {"id": "s5", "title": "Immigration office", "url": "https://example.org/permit", "read": "2027-01-12"},
+    {"id": "s6", "title": "City guide", "url": "https://example.org/city", "read": "2027-01-12"}
+  ],
+  "checked": "2027-01-12"
+}

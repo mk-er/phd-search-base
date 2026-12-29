@@ -1,0 +1,305 @@
+{
+ "_saved": "28 December 2026 from https://api.hr-manager.net/jobportal.svc/ituniversitetet/positionlist/json/?take=500 ; cut down to 4 posts, without the contact persons",
+ "CustomerAlias": "ituniversitetet",
+ "CustomerName": "IT-Universitetet",
+ "TransactionStatus": {
+  "Description": "The operation completed successfully.",
+  "StatusCode": 0
+ },
+ "Items": [
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181922&DepartmentId=3439&MediaId=5",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181922&DepartmentId=3439&MediaId=5",
+   "ApplicationDue": "/Date(1799838000000+0100)/",
+   "Department": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet i København",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "DepartmentTree": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "Id": 181922,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    }
+   ],
+   "Name": "Call for BSc & MSc Head Tutors at IT University of Copenhagen",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 12456,
+    "Name": "Studenterjob",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 12456,
+     "Name": "Studenterjob",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 12430,
+    "Name": "Student Affairs and Programmes",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 12430,
+     "Name": "Student Affairs and Programmes",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1795165699000+0100)/",
+   "StartDate": "/Date(1801436400000+0100)/",
+   "StartDateASAP": false,
+   "WorkPlace": ""
+  },
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181924&DepartmentId=3439&MediaId=5",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181924&DepartmentId=3439&MediaId=5",
+   "ApplicationDue": "/Date(1798844340000+0100)/",
+   "Department": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet i København",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "DepartmentTree": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "Id": 181924,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    }
+   ],
+   "Name": "PhD position in Modular Algebraic Verification of Compilers (MAVERIC) at IT University of Copenhagen",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 12448,
+    "Name": "PhD Studerende",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 12448,
+     "Name": "PhD Studerende",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 19639,
+    "Name": "Theoretical Computer Science",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19639,
+     "Name": "Theoretical Computer Science",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1794907229000+0100)/",
+   "StartDate": "/Date(1806530400000+0200)/",
+   "StartDateASAP": false,
+   "WorkPlace": ""
+  },
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181928&DepartmentId=3439&MediaId=5",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181928&DepartmentId=3439&MediaId=5",
+   "ApplicationDue": "/Date(1799708340000+0100)/",
+   "Department": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet i København",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "DepartmentTree": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "Id": 181928,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    }
+   ],
+   "Name": "PhD student in Software Analysis for Data Science at IT University of Copenhagen",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 12448,
+    "Name": "PhD Studerende",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 12448,
+     "Name": "PhD Studerende",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": null,
+   "PositionLocationMultiSelection": [],
+   "Published": "/Date(1796655538000+0100)/",
+   "StartDate": "/Date(-62135596800000)/",
+   "StartDateASAP": false,
+   "WorkPlace": ""
+  },
+  {
+   "AdvertisementUrl": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181925&DepartmentId=3439&MediaId=5",
+   "AdvertisementUrlSecure": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181925&DepartmentId=3439&MediaId=5",
+   "ApplicationDue": "/Date(1800053940000+0100)/",
+   "Department": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet i København",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "DepartmentTree": {
+    "Address": "Rued Langgaards Vej 7",
+    "City": "København S",
+    "Country": "Danmark",
+    "County": "",
+    "DeepPositionCount": 1,
+    "Id": 3439,
+    "Name": "IT-Universitetet",
+    "POBox": "",
+    "PositionCount": 1,
+    "SubItems": [],
+    "Zip": "2300"
+   },
+   "Id": 181925,
+   "Languages": [
+    {
+     "Code": "en",
+     "IsDefault": true,
+     "IsoCode": "en-US"
+    }
+   ],
+   "Name": "Postdoc Position in Information Systems (Algorithmic Management and Idea Generation) at IT University of Copenhagen",
+   "PositionCategory": {
+    "DeepPositionCount": 1,
+    "Id": 12442,
+    "Name": "Postdoc",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionCategoryMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 12442,
+     "Name": "Postdoc",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "PositionLocation": {
+    "DeepPositionCount": 1,
+    "Id": 19336,
+    "Name": "Digital Business Innovation",
+    "PositionCount": 1,
+    "SubItems": []
+   },
+   "PositionLocationMultiSelection": [
+    {
+     "DeepPositionCount": 1,
+     "Id": 19336,
+     "Name": "Digital Business Innovation",
+     "PositionCount": 1,
+     "SubItems": []
+    }
+   ],
+   "Published": "/Date(1795443990000+0100)/",
+   "StartDate": "/Date(1806530400000+0200)/",
+   "StartDateASAP": false,
+   "WorkPlace": ""
+  }
+ ],
+ "PositionCountCustomer": 11,
+ "PositionCountList": 11,
+ "PositionCountSearch": 11,
+ "PositionCountSkipped": 0
+}

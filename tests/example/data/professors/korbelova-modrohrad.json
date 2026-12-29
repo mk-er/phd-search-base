@@ -1,0 +1,13 @@
+{
+  "name": "Vlasta Korbelová",
+  "group": "Laboratory for Timber Joints",
+  "university": "Modrohrad Technical University",
+  "region": "cz-modrohrad",
+  "fit": {"ada": {"grade": 3, "why": "One project on the proteins in glue for wood, under the microscope."}, "bo": {"grade": 4, "why": "Timber joints with sensors, tested until they crack."}},
+  "accepts_students": "yes",
+  "accepts_evidence": "The faculty lists this group for the admission of 2027.",
+  "themes": ["timber structures", "fracture mechanics"],
+  "links": [{"title": "Group page", "url": "https://example.org/cz-modrohrad"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

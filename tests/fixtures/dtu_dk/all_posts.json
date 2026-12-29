@@ -1,0 +1,161 @@
+{
+ "_saved": "28 December 2026, cut down to a few posts; TotalJobsCount changed to fit",
+ "items": [
+  {
+   "SearchId": 1,
+   "UseExactKeywordFlag": false,
+   "ExecuteSpellCheckFlag": true,
+   "Radius": 0,
+   "RadiusUnit": "MI",
+   "Facets": "CATEGORIES;ORGANIZATIONS",
+   "Offset": 0,
+   "Limit": 200,
+   "SortBy": "POSTING_DATES_DESC",
+   "TotalJobsCount": 5,
+   "SiteNumber": "CX_1",
+   "requisitionList": [
+    {
+     "Id": "8893",
+     "Title": "PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven Systems - DTU Wind",
+     "PostedDate": "2026-12-23",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283235,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003717784,
+     "ShortDescriptionStr": "Teach motor drives to offer their own flexibility to the grid! Three ERC-funded PhDs at DTU: develop machine learning and run it on DSPs and drives in our lab, with research stays at Princeton, NUS or ETH Zurich possible.",
+     "PrimaryLocation": "Kgs. Lyngby, Denmark",
+     "Distance": 1797984000000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 7
+    },
+    {
+     "Id": "8889",
+     "Title": "Konsulent i europæisk teknologipolitik, strategisk fremsyn og erhvervsudvikling - DTU Partnerskaber",
+     "PostedDate": "2026-12-22",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283235,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003720411,
+     "ShortDescriptionStr": "Bliv en del af DTU Partnerskaber og vær med til at forme Europas fremtid inden for kritiske teknologier. Kombinér teknologipolitik, erhvervsstrategi og strategisk fremsyn for at styrke europæiske værdikæder, udvikle teknologi-roadmaps og skabe nye strategiske partnerskaber.",
+     "PrimaryLocation": "Kgs. Lyngby, Denmark",
+     "Distance": 1797897600000.0,
+     "TrendingFlag": false,
+     "BeFirstToApplyFlag": true,
+     "Relevancy": 7
+    },
+    {
+     "Id": "8888",
+     "Title": "Postdoc in Nanoscale Quantum Imaging with Scanning NV Magnetometry - DTU Energy",
+     "PostedDate": "2026-12-21",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283235,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003716163,
+     "ShortDescriptionStr": "Nanoscale quantum imaging unlocks new insight into functional processes in materials and devices. This position will use a unique cryogenic setup with scanning NV magnetometers to study solid-state materials and batteries.",
+     "PrimaryLocation": "Kgs. Lyngby, Denmark",
+     "Distance": 1797811200000.0,
+     "TrendingFlag": false,
+     "BeFirstToApplyFlag": true,
+     "Relevancy": 7
+    },
+    {
+     "Id": "8868",
+     "Title": "PhD scholarship in Context-Aware AI for Identifying Traveller Behaviour - DTU Management",
+     "PostedDate": "2026-12-17",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283235,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003724317,
+     "ShortDescriptionStr": "Are you passionate about AI and transport? As a PhD student at DTU Management, you will use large language models to identify traveller behaviour from GPS data, developing context-aware, privacy-conscious methods that make travel surveys smarter and less burdensome.",
+     "PrimaryLocation": "Kgs. Lyngby, Denmark",
+     "Distance": 1797465600000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 4
+    },
+    {
+     "Id": "8834",
+     "Title": "PhD scholarship in training and feedback for myoelectric prosthetics - DTU Engineering Technology",
+     "PostedDate": "2026-12-14",
+     "Language": "US",
+     "PrimaryLocationCountry": "DK",
+     "GeographyId": 300000186283233,
+     "HotJobFlag": false,
+     "BusinessUnitId": 300000003511087,
+     "LegalEmployerId": 300000003514001,
+     "OrganizationId": 300000003718076,
+     "ShortDescriptionStr": "Conduct research in feedback for user training in prosthetic hands delivered in mixed reality. Evaluate your findings in patient population and work closely with international clinical partners.",
+     "PrimaryLocation": "Ballerup, Denmark",
+     "Distance": 1797206400000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 4
+    }
+   ],
+   "categoriesFacet": [
+    {
+     "Id": 300000003514097,
+     "Name": "TAP",
+     "TotalCount": 38
+    },
+    {
+     "Id": 300000003514094,
+     "Name": "Phd",
+     "TotalCount": 36
+    },
+    {
+     "Id": 300000003514100,
+     "Name": "VIP B",
+     "TotalCount": 27
+    },
+    {
+     "Id": 300000003514091,
+     "Name": "VIP A",
+     "TotalCount": 10
+    }
+   ],
+   "organizationsFacet": [
+    {
+     "Id": 300000003716163,
+     "Name": "DTU Energy",
+     "TotalCount": 8
+    },
+    {
+     "Id": 300000003717784,
+     "Name": "DTU Wind",
+     "TotalCount": 7
+    },
+    {
+     "Id": 300000003720411,
+     "Name": "Office for Research, Advice and Innovation",
+     "TotalCount": 5
+    },
+    {
+     "Id": 300000003718076,
+     "Name": "DTU Engineering Technology",
+     "TotalCount": 3
+    },
+    {
+     "Id": 300000003724317,
+     "Name": "DTU Management",
+     "TotalCount": 3
+    }
+   ]
+  }
+ ],
+ "count": 1,
+ "hasMore": false
+}

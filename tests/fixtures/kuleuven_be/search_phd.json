@@ -1,0 +1,127 @@
+{
+ "_saved": "28 December 2026, cut down; 6 of 40 posts",
+ "total_nb_hits": 6,
+ "page": 0,
+ "hits": [
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60771008",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20261231",
+    "city": "Leuven",
+    "id": "60771008",
+    "orgUnitDescription": "Numerical Analysis and Applied Mathematics (NUMA), Leuven (Arenberg)",
+    "posting": {
+     "title": "PhD position in numerical analysis for high-dimensional function approximation",
+     "teaser": "Analysis of quasi-Monte Carlo methods for function approximation."
+    }
+   },
+   "sort": [
+    1,
+    20261013
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60787348",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270104",
+    "city": "Kortrijk",
+    "id": "60787348",
+    "orgUnitDescription": "Centre for Innovation and the Development of Teacher and School",
+    "posting": {
+     "title": "The language expert as teacher leader",
+     "teaser": "The Language Expert: A Game-Changer in Elementary Schools? Explore how language experts empower their colleagues and work toward a doctoral degree that makes an impact."
+    }
+   },
+   "sort": [
+    1,
+    20261117
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60786233",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20261231",
+    "city": "Brugge",
+    "id": "60786233",
+    "orgUnitDescription": "Waves: Core Research and Engineering (WaveCore), Bruges Campus",
+    "posting": {
+     "title": "PhD researcher - Dynamic Safety Assurance for Autonomous Outdoor Operation",
+     "teaser": "Passionate about autonomous systems and safety engineering? Join the COSAIN project as a Junior Researcher and help shape next-generation runtime safety assurance for autonomous outdoor operations."
+    }
+   },
+   "sort": [
+    1,
+    20261114
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60789281",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270115",
+    "city": "Leuven",
+    "id": "60789281",
+    "orgUnitDescription": "Operations Management Research Group (main work address Leuven)",
+    "posting": {
+     "title": "PhD Position in Operations Management",
+     "teaser": "Ready to shape the next generation of circular business models?"
+    }
+   },
+   "sort": [
+    1,
+    20261123
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60799473",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270111",
+    "city": "Leuven/Antwerpen",
+    "id": "60799473",
+    "orgUnitDescription": "Accounting Research Group (main work address Antwerp)",
+    "posting": {
+     "title": "PhD Researcher in Management Accounting and Control",
+     "teaser": "PhD Researcher in Management Accounting and Control\n"
+    }
+   },
+   "sort": [
+    1,
+    20261212
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60784851",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270112",
+    "city": "Leuven",
+    "id": "60784851",
+    "orgUnitDescription": "Manufacturing Processes and Systems (MaPS), De Nayer (Sint-Katelijne-Waver) Campus",
+    "posting": {
+     "title": "MSCA PhD Vacancy at KU Leuven for INTELLASE (DC14) “Development of multi-sensor fusion methodologies for femtosecond laser machining”",
+     "teaser": "MSCA PhD Vacancy at KU Leuven"
+    }
+   },
+   "sort": [
+    1,
+    20261112
+   ]
+  }
+ ]
+}

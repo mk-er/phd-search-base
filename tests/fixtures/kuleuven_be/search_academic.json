@@ -1,0 +1,107 @@
+{
+ "_saved": "28 December 2026, cut down; 5 of 68 posts",
+ "total_nb_hits": 5,
+ "page": 0,
+ "hits": [
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60804915",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270129",
+    "city": "Leuven",
+    "id": "60804915",
+    "orgUnitDescription": "Biochemistry, Molecular and Structural Biology",
+    "posting": {
+     "title": "PhD/Postdoc position in high-resolution fluorescence imaging",
+     "teaser": "Develop new models and analysis to reveal nanoscale cell functioning"
+    }
+   },
+   "sort": [
+    1,
+    20261222
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60741705",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270112",
+    "city": "Leuven",
+    "id": "60741705",
+    "orgUnitDescription": "Department of Electrical Engineering (ESAT)",
+    "posting": {
+     "title": "Professor in Machine Learning in Computational Biology",
+     "teaser": "Decode Life. Lead in AI."
+    }
+   },
+   "sort": [
+    1,
+    20261222
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60771008",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20261231",
+    "city": "Leuven",
+    "id": "60771008",
+    "orgUnitDescription": "Numerical Analysis and Applied Mathematics (NUMA), Leuven (Arenberg)",
+    "posting": {
+     "title": "PhD position in numerical analysis for high-dimensional function approximation",
+     "teaser": "Analysis of quasi-Monte Carlo methods for function approximation."
+    }
+   },
+   "sort": [
+    1,
+    20261013
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60795676",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270201",
+    "city": "Leuven",
+    "id": "60795676",
+    "orgUnitDescription": "Work, Organisational and Personnel Psychology",
+    "posting": {
+     "title": "Postdoctoral researcher on leadership and employee development",
+     "teaser": "How do leaders develop their employees?"
+    }
+   },
+   "sort": [
+    1,
+    20261214
+   ]
+  },
+  {
+   "_index": "jobsite-en_2026-03-27_09h49m09s411",
+   "_id": "60798228",
+   "_score": 1,
+   "_source": {
+    "occupation": "Full-time",
+    "applyBefore": "20270201",
+    "city": "Leuven",
+    "id": "60798228",
+    "orgUnitDescription": "Distributed and Secure Software (DistriNet), Group T Leuven Campus",
+    "posting": {
+     "title": "Crypto-agile, PQC-ready software systems",
+     "teaser": "Build Quantum-Ready Software"
+    }
+   },
+   "sort": [
+    1,
+    20261209
+   ]
+  }
+ ]
+}

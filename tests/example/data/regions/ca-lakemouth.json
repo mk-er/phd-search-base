@@ -1,0 +1,61 @@
+{
+  "name": "Lakemouth",
+  "country": "Canada",
+  "currency": "CAD",
+  "status": "watched",
+  "why": "A group that watches single proteins move, and one that puts sensors into bridges, in one city by a lake.",
+  "cities": ["Lakemouth", "Old Mill"],
+  "universities": [
+    {
+      "name": "LKT - Lakemouth University of Technology",
+      "aliases": ["LKT", "Lakemouth University of Technology"],
+      "cities": ["Lakemouth"],
+      "departments": {"ada": ["Department of Physics"], "bo": ["Department of Civil Engineering", "CivE"]},
+      "readers": ["lakemouth_jobs"],
+      "pay": {"net_per_month": 2350, "year": 2027, "duration_years": 4, "basis": "stipend with a teaching job, after tuition, the same every month", "certainty": "official", "sources": ["s1"]},
+      "commute": {"minutes": 22, "mode": "bus", "parts": {"walking": 6, "public transport": 16}, "from": "Elm Row", "sources": ["s2"]}
+    },
+    {
+      "name": "Old Mill College",
+      "about": "A small public college for building trades, with a few PhD places in timber research.",
+      "aliases": ["Old Mill College", "OMC"],
+      "cities": ["Old Mill"],
+      "departments": {"bo": ["School of Building Science"]},
+      "readers": ["lakemouth_jobs"],
+      "pay": {"net_per_month": null, "year": 2027, "duration_years": 4, "basis": "not found", "certainty": "unknown", "sources": []},
+      "commute": {"minutes": 52, "mode": "train", "from": "Elm Row", "sources": ["s2"]}
+    }
+  ],
+  "homes": [
+    {"what": "1 room, 26 m², Harbour Street", "cost_per_month": 1250, "fits": false, "note": "too small for two", "sources": ["s3"]},
+    {"what": "2 rooms, 54 m², Elm Row", "cost_per_month": 1850, "fits": true, "note": "listing of 10 January 2027", "sources": ["s3"]}
+  ],
+  "costs_per_month": [
+    {"what": "Food", "amount": 860, "sources": ["s4"]},
+    {"what": "Transport", "amount": 210, "sources": ["s2"]},
+    {"what": "Electricity, internet and phones", "amount": 240, "sources": ["s4"]},
+    {"what": "Everything else", "amount": 640, "note": "clothes, dentist, one trip home a year", "sources": ["s4"]}
+  ],
+  "once": [
+    {"what": "Deposit for the home", "amount": 1850, "sources": ["s3"]},
+    {"what": "Permits for two", "amount": 470, "sources": ["s5"]},
+    {"what": "Flights and boxes", "amount": 2600, "sources": ["s2"]}
+  ],
+  "permit": {"possible": "yes", "text": "A study permit for each of the two. It takes about ten weeks.", "sources": ["s5"]},
+  "topics": {
+    "nature": {"verdict": "good", "text": "The canoe club is at the edge of the city, and forty lakes are within an hour by bus.", "sources": ["s6"]},
+    "language": {"verdict": "ok", "text": "Everybody speaks English. Some letters from the authorities come in French.", "sources": []},
+    "winter": {"verdict": "bad", "text": "Fog from the lake covers the sun on most days from November to March.", "sources": ["s6"]}
+  },
+  "rates": {"CAD": 1, "EUR": 1.6},
+  "unknown": ["The pay at Old Mill College"],
+  "sources": [
+    {"id": "s1", "title": "Pay of doctoral students 2027", "url": "https://example.org/pay", "read": "2027-01-10"},
+    {"id": "s2", "title": "Journey planner", "url": "https://example.org/travel", "read": "2027-01-10"},
+    {"id": "s3", "title": "Homes to rent", "url": "https://example.org/homes", "read": "2027-01-10"},
+    {"id": "s4", "title": "Reference budget 2027", "url": "https://example.org/budget", "read": "2027-01-10"},
+    {"id": "s5", "title": "Immigration office", "url": "https://example.org/permit", "read": "2027-01-10"},
+    {"id": "s6", "title": "City guide", "url": "https://example.org/city", "read": "2027-01-10"}
+  ],
+  "checked": "2027-01-10"
+}

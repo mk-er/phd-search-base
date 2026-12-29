@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Working folders of helper agents (guides/work-with-helpers.md)
+agent_temp_folders/*
+!agent_temp_folders/README.md

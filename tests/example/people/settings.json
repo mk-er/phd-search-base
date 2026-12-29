@@ -1,0 +1,54 @@
+{
+  "people": {
+    "ada": {
+      "name": "Ada",
+      "id_prefix": "A",
+      "profile": [
+        "people/ada/profile.md"
+      ],
+      "keywords": {
+        "core": [
+          "molecular dynamics",
+          "protein folding",
+          "cryo-EM",
+          "single-molecule",
+          "membrane protein"
+        ],
+        "support": [
+          "biophysics",
+          "microscopy",
+          "simulation",
+          "protein",
+          "statistical physics",
+          "fluorescence"
+        ]
+      }
+    },
+    "bo": {
+      "name": "Bo",
+      "id_prefix": "B",
+      "profile": [
+        "people/bo/profile.md"
+      ],
+      "keywords": {
+        "core": [
+          "structural health monitoring",
+          "bridge design",
+          "fatigue",
+          "fracture mechanics",
+          "timber structures"
+        ],
+        "support": [
+          "civil engineering",
+          "steel",
+          "concrete",
+          "sensors",
+          "vibration",
+          "bridges"
+        ]
+      }
+    }
+  },
+  "others": [],
+  "keyword_threshold": 4
+}

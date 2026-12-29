@@ -1,0 +1,13 @@
+{
+  "name": "Leopold Ahrnstein",
+  "group": "Electron Microscopy Group",
+  "university": "University of Falkenquell",
+  "region": "at-falkenquell",
+  "fit": {"ada": {"grade": 4, "why": "Pictures of membrane proteins in many positions. The movement between them is only calculated."}},
+  "accepts_students": "unknown",
+  "accepts_evidence": "No page about open places was found.",
+  "themes": ["cryo-EM", "membrane proteins"],
+  "links": [{"title": "Group page", "url": "https://example.org/at-falkenquell"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

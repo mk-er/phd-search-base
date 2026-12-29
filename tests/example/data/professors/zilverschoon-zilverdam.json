@@ -1,0 +1,13 @@
+{
+  "name": "Marijke Zilverschoon",
+  "group": "Folding and Fracture Lab",
+  "university": "Zilverdam University of Technology",
+  "region": "nl-zilverdam",
+  "fit": {"ada": {"grade": 4, "why": "Unfolds single proteins and simulates the same experiment."}, "bo": {"grade": 3, "why": "Cracks in steel, but mostly in small samples."}},
+  "accepts_students": "unknown",
+  "accepts_evidence": "The lab hires through the adverts of the university.",
+  "themes": ["protein unfolding", "fracture mechanics"],
+  "links": [{"title": "Group page", "url": "https://example.org/nl-zilverdam"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Modrohrad",
+  "country": "Czechia",
+  "currency": "CZK",
+  "status": "chosen",
+  "why": "One group that tests timber joints until they crack, and it also fits Ada a little.",
+  "cities": ["Modrohrad"],
+  "universities": [
+    {
+      "name": "Modrohrad Technical University",
+      "aliases": ["Modrohrad Technical University", "TU Modrohrad"],
+      "cities": ["Modrohrad"],
+      "departments": {"ada": ["Faculty of Science"], "bo": ["Institute of Experimental Mechanics"]},
+      "readers": [],
+      "pay": {"net_per_month": null, "year": 2027, "duration_years": 4, "basis": "a stipend with a part-time job, and the job is not described", "certainty": "unknown", "sources": []},
+      "commute": {"minutes": 25, "mode": "tram", "parts": {"walking": 10, "public transport": 15}, "from": "Horní Zahrady", "sources": ["s1"]}
+    }
+  ],
+  "homes": [{"what": "2 rooms, 55 m², Horní Zahrady", "cost_per_month": 21500, "fits": null, "note": "listing of 12 January 2027, which does not say whether two people may live there", "sources": ["s2"]}],
+  "costs_per_month": [
+    {"what": "Food", "amount": 11000, "sources": ["s3"]},
+    {"what": "Transport", "amount": 1100, "sources": ["s1"]},
+    {"what": "Electricity, internet and phones", "amount": 4200, "sources": ["s3"]},
+    {"what": "Everything else", "amount": 6500, "sources": ["s3"]}
+  ],
+  "permit": {"possible": "unknown", "text": "The office answers only after an offer. Two pages of the ministry disagree.", "sources": ["s4"]},
+  "topics": {
+    "nature": {"verdict": "good", "text": "A slow river for canoes runs through the city.", "sources": ["s5"]},
+    "language": {"verdict": "ok", "text": "English is enough at the university and in the centre.", "sources": ["s5"]}
+  },
+  "rates": {"CZK": 1, "EUR": 24.8},
+  "unknown": ["How much a doctoral student earns with the part-time job"],
+  "sources": [
+    {"id": "s1", "title": "Journey planner", "url": "https://example.org/travel", "read": "2027-01-12"},
+    {"id": "s2", "title": "Homes to rent", "url": "https://example.org/homes", "read": "2027-01-12"},
+    {"id": "s3", "title": "Reference budget 2027", "url": "https://example.org/budget", "read": "2027-01-12"},
+    {"id": "s4", "title": "Immigration office", "url": "https://example.org/permit", "read": "2027-01-12"},
+    {"id": "s5", "title": "City guide", "url": "https://example.org/city", "read": "2027-01-12"}
+  ],
+  "checked": "2027-01-12"
+}

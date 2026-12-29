@@ -1,0 +1,41 @@
+name: Daily watch
+
+# Reads the job sites of the watched regions once a day (guides/daily-watch.md).
+# This file does nothing where it lies. To start the watch, copy it to .github/workflows/ and push.
+on:
+  schedule:
+    # Three starts a day (UTC), because GitHub often starts scheduled runs late or drops them. The first one that finds
+    # no run of today does the work, and the others end at once. Not at the start of an hour, when GitHub is busiest.
+    - cron: "17 5 * * *"
+    - cron: "37 11 * * *"
+    - cron: "47 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Is today's run already done?
+        id: today
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -f data/watch/runs.jsonl ] && grep -q "^{\"date\": \"$(date -u +%F)\"" data/watch/runs.jsonl; then
+            echo "Today's run is done."
+            echo "done=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v7
+        if: steps.today.outputs.done != 'true'
+        with:
+          python-version: "3.13"
+      - name: Read the job sites and save what is new
+        if: steps.today.outputs.done != 'true'
+        run: bash scripts/watch/daily.sh

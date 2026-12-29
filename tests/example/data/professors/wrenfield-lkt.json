@@ -1,0 +1,18 @@
+{
+  "name": "Philippa Wrenfield",
+  "group": "Wood Fibre Lab",
+  "university": "LKT - Lakemouth University of Technology",
+  "region": "ca-lakemouth",
+  "fit": {
+    "ada": {"grade": 3, "why": "Pulls on single molecules of wood, but to make a stronger material and not to see how they fold.",
+            "graded_by": "ada", "graded_on": "2027-01-09", "history": [{"grade": 4, "graded_on": "2027-01-08", "graded_by": "agent", "why_changed": "Ada's feedback."}]},
+    "bo": {"grade": 2, "why": "Timber, but only as small samples. No structures.",
+           "graded_by": "bo", "graded_on": "2027-01-09", "history": [{"grade": 3, "graded_on": "2027-01-08", "graded_by": "agent", "why_changed": "Bo's feedback."}]}
+  },
+  "accepts_students": "unknown",
+  "accepts_evidence": "The last advert is from 2025.",
+  "themes": ["cellulose", "atomic force microscopy"],
+  "links": [{"title": "Group page", "url": "https://example.org/ca-lakemouth"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

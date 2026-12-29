@@ -1,0 +1,24 @@
+{
+  "name": "Lingonfors",
+  "country": "Sweden",
+  "currency": "SEK",
+  "status": "not chosen",
+  "status_why": "Only one group, and it fits Ada weakly. Bo found nobody there.",
+  "rough": true,
+  "why": "One group works with membrane proteins.",
+  "cities": ["Lingonfors"],
+  "universities": [
+    {
+      "name": "Lingonfors University",
+      "aliases": ["Lingonfors University"],
+      "cities": ["Lingonfors"],
+      "departments": {"ada": ["Department of Biochemistry"], "bo": ["Department of Building Materials"]},
+      "readers": [],
+      "pay": {"net_per_month": 25830, "year": 2027, "duration_years": 4, "basis": "the salary ladder of another university, and a tax of 24 percent", "certainty": "estimate", "sources": []}
+    }
+  ],
+  "homes": [{"what": "2 rooms near the centre", "cost_per_month": 11450, "fits": null, "note": "the first advert of a search", "sources": []}],
+  "costs_per_month": [{"what": "All other costs for two", "amount": 21500, "note": "the costs of Lakemouth, a little lower", "sources": []}],
+  "rates": {"SEK": 1, "EUR": 11.3},
+  "checked": "2027-01-08"
+}

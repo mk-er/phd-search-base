@@ -1,0 +1,13 @@
+{
+  "name": "Desmond Achterby",
+  "group": "Living Bridges Group",
+  "university": "LKT - Lakemouth University of Technology",
+  "region": "ca-lakemouth",
+  "fit": {"bo": {"grade": 4, "why": "Bridges with sensors that report their own damage. All of them are made of steel, and none of timber."}},
+  "accepts_students": "unknown",
+  "accepts_evidence": "The group page says nothing about open places.",
+  "themes": ["structural health monitoring", "fatigue"],
+  "links": [{"title": "Group page", "url": "https://example.org/ca-lakemouth"}],
+  "depth": "light",
+  "checked": "2027-01-08"
+}

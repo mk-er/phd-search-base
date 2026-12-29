@@ -1,0 +1,47 @@
+{
+  "excluded_countries": [
+    {
+      "country": "Atlantis",
+      "why": "too far from family"
+    }
+  ],
+  "money_left_per_month": {
+    "amount": 300,
+    "currency": "EUR",
+    "counts": "normal month"
+  },
+  "commute_minutes": 45,
+  "commute_minutes_by_mode": {
+    "walking": 15
+  },
+  "commute_modes": [
+    "public transport",
+    "bicycle"
+  ],
+  "earliest_start": "2027-08-01",
+  "latest_start": "2028-02-01",
+  "savings": {
+    "amount": 5000,
+    "currency": "EUR"
+  },
+  "topics": [
+    {
+      "id": "nature",
+      "name": "Nature nearby",
+      "kind": "wish",
+      "note": "a lake and a canoe, at least in summer"
+    },
+    {
+      "id": "language",
+      "name": "Daily life in English",
+      "kind": "limit",
+      "note": ""
+    },
+    {
+      "id": "winter",
+      "name": "Not too dark in winter",
+      "kind": "wish",
+      "note": ""
+    }
+  ]
+}
