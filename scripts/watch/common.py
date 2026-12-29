@@ -200,36 +200,53 @@ def _iso(y: int, mo: int, d: int) -> str | None:
 # The blocking words are checked only in the clause just before the label, so "invites applications for
 # a PhD position starting on 1 April 2027" still gives a start. A label at the end of its line, such as
 # "Entry date:" on JKU or "Offer Starting Date:" on EURAXESS, takes its value from the next line.
+# "..., starting in January 2027" after a comma is a weak label: every word of the sentence before it counts as its clause,
+# because "we review applications every week, starting 8 January 2027" is about the applications.
+# Raise START_READER whenever a change here can give another start for the same advert. The watch then reads the start of
+# every open post once more, so that old mistakes do not stay.
+
+START_READER = 2
 
 _MONTHS_FOLDED = {fold(k): v for k, v in _MONTHS.items()}
 _MONTH_ALT = "|".join(sorted(_MONTHS_FOLDED, key=len, reverse=True))
 _NOT_SELECTION = r"(?!\s+(?:interview|review|screen|select|assess|evaluat))"  # "we will start reviewing candidates"
+_JOB = r"(?:positions?|jobs?|vacanc(?:y|ies)|employment|appointments?|contracts?|phds?|candidates?|you)"
+_WEAK_LABEL = r"(?:,\s*starting|\band\s+(?:will\s+)?starts?)\b(?=\s+(?:preferabl[ey]|ideally|in|on|from|as|by|between|around|no\s+later|\d))"
 _START_LABEL = re.compile(
+    rf"(?P<weak>{_WEAK_LABEL})|"
     r"start(?:ing)?\s*(?:date|time)|date\s+of\s+(?:start|entry|commencement|employment)|commencement\s+date|\bentry\s+date\b|"
-    r"\b(?:position|job|vacancy|employment|appointment|contract|phd|candidate|you)\b[^.;:\n]{0,40}?"
+    rf"\b{_JOB}\b[^.;:\n]{{0,40}}?"
     rf"\b(?:start|starts|starting|begin|begins|commence|commences|commencing)\b(?!\s+(?:at|with)\b){_NOT_SELECTION}|"
     rf"\b(?:to|will|can|could|should|would)\s+(?:start|begin|commence)\b{_NOT_SELECTION}|"
     r"^\W*starting\b(?!\s+(?:salary|point))|\bcommencing\b|"
+    r"^\W*start\b(?=\s*:)|\b(?:expected|anticipated|planned|preferred|tentative|intended|envisaged|estimated|earliest)\s+start\b(?!\s*(?:date|time))|"
+    rf"\b{_JOB}\s+(?:is|are|will\s+be)\s+available\b(?=\s+(?:from|as|in|immediately|starting)\b)|"
+    r"\bvoraussichtlich\s+ab\b|"
     r"^\W*ab(?:\s+dem)?(?=\s+\d)|"  # German "Ab 01.01.2027 befristet ..." at the start of a line
     r"\boppstart|\btiltredelse|\btiltraedelse|\btilltrade\w*|\bstartdatum|\bingangsdatum|\baanvangsdatum|"
     r"\bbesetzung\s+ab\b|\bdienstantritt|\barbeitsbeginn|\beintritt\w*|\bbeginn\b|\bentree\s+en\s+fonction|\bdate\s+de\s+debut")
 # Words just before the label, or inside it, that show the sentence is about something other than the job's start.
 _START_NOT = re.compile(r"\b(applications?|apply|review\w*|screen\w*|interview\w*|salary|salaries|degree|admission|admitted|"
-                        r"motivation|letter|profile|constraints?|seminar|deadline|grant)\b")
+                        r"motivation|letter|profile|constraints?|seminar|deadline|grant|evaluations?|selection|assessments?|bewerbung\w*)\b")
+_OTHER_START = re.compile(r"\b(projects?|courses?|semester|workshops?|lectures?|schools?)\b")  # things that start too, before a weak label
 # The clause just before a label starts after the last of these. "for" ends "invites applications for".
 # "and" is no break: "submit your application and state your preferred start date (e.g. 1 March)" gives no start.
 _CLAUSE_BREAK = re.compile(r"[,;:()]|\bfor\b")
-_D, _Y, _M = r"(\d{1,2})(?:st|nd|rd|th)?", r"(20\d\d)", rf"({_MONTH_ALT})\.?"
+_D, _M = r"(\d{1,2})(?:st|nd|rd|th)?", rf"({_MONTH_ALT})\.?"
+_Y = r"(20\d\d)(?!\d)"  # no word end after it, because some adverts write "28 January 2027or as agreed"
+_TO = r"(?:\s*[-\u2013\u2014/]\s*|\s+(?:to|and|or)\s+)"
 _START_VALUES = [  # (kind, pattern), most specific first; overlapping later matches are dropped
     ("date_ymd", re.compile(rf"\b{_Y}-(\d{{1,2}})-(\d{{1,2}})\b")),
-    ("date_dmy", re.compile(rf"\b(\d{{1,2}})([./])(\d{{1,2}})\2{_Y}\b")),  # D/M/Y, or M/D/Y on month-first sites
-    ("date_dMy", re.compile(rf"\b{_D}\.?\s+(?:of\s+)?{_M},?\s+{_Y}\b")),
-    ("date_Mdy", re.compile(rf"\b{_M}\s+{_D},?\s+{_Y}\b")),
-    ("season", re.compile(rf"\b(?:(early|late|mid)[- ]?\s*)?(spring|summer|fall|autumn|winter)\s+(?:of\s+)?{_Y}\b")),
-    ("month", re.compile(rf"\b{_M},?\s+(?:of\s+)?{_Y}\b")),
-    ("part", re.compile(rf"\b(early|late|mid|beginning of|start of|end of)[- ]?\s*{_Y}\b")),
-    ("quarter", re.compile(rf"\bq([1-4])\s+{_Y}\b")),
-    ("year", re.compile(rf"\b(?:in|during)\s+{_Y}\b")),
+    ("date_dmy", re.compile(rf"\b(\d{{1,2}})([./])(\d{{1,2}})\2{_Y}")),  # D/M/Y, or M/D/Y on month-first sites
+    ("dates", re.compile(rf"(?<=\bbetween )(?:the )?{_D}\.?\s+(?:of\s+)?{_M}{_TO}(?:the )?{_D}\.?\s+(?:of\s+)?{_M},?\s+{_Y}")),
+    ("date_dMy", re.compile(rf"\b{_D}(?:\.?\s+(?:of\s+)?|-){_M}(?:,?\s+|-){_Y}")),
+    ("date_Mdy", re.compile(rf"\b{_M}\s+{_D},?\s+{_Y}")),
+    ("season", re.compile(rf"\b(?:(early|late|mid)[- ]?\s*)?(spring|summer|fall|autumn|winter)\s+(?:of\s+)?{_Y}")),
+    ("months", re.compile(rf"\b{_M}({_TO}){_M},?\s+(?:of\s+)?{_Y}")),
+    ("month", re.compile(rf"\b{_M},?\s+(?:of\s+)?{_Y}")),
+    ("part", re.compile(rf"\b(early|late|mid|beginning of|start of|end of)[- ]?\s*{_Y}")),
+    ("quarter", re.compile(rf"\bq([1-4])\s+{_Y}")),
+    ("year", re.compile(rf"\b(?:in|during)\s+{_Y}")),
     ("month_only", re.compile(rf"\b(?:in|from|on|by)\s+{_M}(?!\s*,?\s*\d)\b")),
     ("asap", re.compile(r"\b(?:as soon as possible|asap|immediately|snarest|snarast|hurtigst muligt|so bald wie moglich|"
                         r"ehestmoglich|ab sofort|des que possible|zo snel mogelijk|zo spoedig mogelijk|per direct)\b")),
@@ -274,29 +291,44 @@ def _start_part(kind: str, m: re.Match, month_first: bool = False) -> dict | Non
     return {"kind": kind}
 
 
+def _start_pair(kind: str, m: re.Match) -> list[dict]:
+    """The two ends of "January or February 2027", "February \u2013 March 2027" or "between 1 April and 1 May 2027". Only the
+    second one names the year, so an end that comes later in the calendar belongs to the year before."""
+    g = m.groups()
+    if kind == "months":
+        first, second, year = _MONTHS_FOLDED[g[0]], _MONTHS_FOLDED[g[2]], int(g[3])
+        return [{"kind": "month", "month": first, "year": year - (first > second)},
+                {"kind": "month", "month": second, "year": year, "join": "or" if g[1].strip() == "or" else "to"}]
+    first, second, year = _MONTHS_FOLDED[g[1]], _MONTHS_FOLDED[g[3]], int(g[4])
+    ends = [_iso(year - (first > second), first, int(g[0])), _iso(year, second, int(g[2]))]
+    return [{"kind": "date", "date": ends[0]}, {"kind": "date", "date": ends[1], "join": "to"}] if all(ends) else []
+
+
 def _start_values(rest: str, month_first: bool = False) -> list[dict]:
     """The start values in the part of a sentence after its start label, in order, with modifiers."""
-    found: list[tuple[int, int, dict]] = []
+    found: list[tuple[int, int, list[dict]]] = []
     for kind, pattern in _START_VALUES:
         for m in pattern.finditer(rest):
             if any(m.start() < e and s < m.end() for s, e, _ in found):
                 continue
-            part = _start_part(kind, m, month_first)
-            if part and (part.get("year") or 2020) >= 2020 and (part.get("date") or "2020") >= "2020":
-                found.append((m.start(), m.end(), part))
+            values = _start_pair(kind, m) if kind in ("dates", "months") else [_start_part(kind, m, month_first)]
+            if values and all(v and (v.get("year") or 2020) >= 2020 and (v.get("date") or "2020") >= "2020" for v in values):
+                found.append((m.start(), m.end(), values))
     found.sort(key=lambda f: f[0])
     parts, prev_end = [], 0
-    for s, e, part in found:
+    for s, e, (part, *more) in found:
         gap = rest[prev_end:s]
         if parts and re.search(r"\b(or|eller|oder|ou)\b", gap):
             part["join"] = "or"
+        elif len(parts) == 1 and re.fullmatch(r"\s*and\s+(?:the\s+)?", gap) and re.search(r"\bbetween\s+(?:the\s+)?$", rest[:found[0][0]]):
+            part["join"] = "to"  # "between 1 April 2027 and 1 May 2027"
         if re.search(r"\b(preferabl[ey]|ideally|preferred)\b", gap):
             part["preferably"] = True
         if re.search(r"\b(before|prior to)\W*$", gap):
             part["bound"] = "before"
-        elif re.search(r"\b(no later than|not later than|at the latest by|latest by|by)\W*$", gap):
+        elif re.search(r"\b(no later than|not later than|at the latest by|latest by|latest|by)\W*$", gap):
             part["bound"] = "latest"
-        parts.append(part)
+        parts += [part, *more]
         prev_end = e
     return parts
 
@@ -312,8 +344,9 @@ def extract_start(text: str, *, month_first: bool = False) -> dict | None:
             pos = 0
             while label := _START_LABEL.search(folded, pos):
                 pos = label.start() + 1  # a rejected label may hide a shorter one inside it
-                clause = _CLAUSE_BREAK.split(folded[:label.start()])[-1]
-                if _START_NOT.search(clause + label.group(0)):
+                before = folded[:label.start()]
+                clause = before if label["weak"] else _CLAUSE_BREAK.split(before)[-1]
+                if _START_NOT.search(clause + label.group(0)) or (label["weak"] and _OTHER_START.search(before)):
                     continue
                 rest, quote = folded[label.end():label.end() + 160], sentence.strip()
                 if not rest.strip(" \t:.-") and k == len(sentences) - 1:  # "Entry date:" with the value on the next line
@@ -337,12 +370,20 @@ def show_date(iso: str | None) -> str:
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
 
 
+def _same_year_follows(parts: list[dict], n: int) -> bool:
+    """True when part n and the next one are the two ends of a range or a choice in the same year."""
+    if n + 1 >= len(parts) or parts[n]["kind"] not in ("date", "month") or parts[n + 1]["kind"] != parts[n]["kind"]:
+        return False
+    year = lambda p: str(p.get("date") or p["year"])[:4]
+    return parts[n + 1].get("join") in ("to", "or") and year(parts[n]) == year(parts[n + 1])
+
+
 def show_start(start: dict | None) -> str:
     """The start that extract_start read, as text, e.g. "by agreement, preferably before 1 March 2027"."""
     if not start or not start.get("parts"):
         return ""
     out = []
-    for p in start["parts"]:
+    for n, p in enumerate(start["parts"]):
         kind = p["kind"]
         if kind == "date":
             s = show_date(p["date"])
@@ -360,6 +401,8 @@ def show_start(start: dict | None) -> str:
             s = f"in {p['year']}"
         else:
             s = {"asap": "as soon as possible", "agreement": "by agreement", "flexible": "flexible"}[kind]
+        if _same_year_follows(start["parts"], n):  # "February – March 2027" names the year once
+            s = s.rpartition(" ")[0]
         if p.get("bound") == "before":
             s = f"before {s}"
         elif p.get("bound") == "latest":
@@ -367,7 +410,7 @@ def show_start(start: dict | None) -> str:
         if p.get("preferably"):
             s = f"preferably {s}"
         if out:
-            out.append(" or " if p.get("join") == "or" else ", ")
+            out.append({"or": " or ", "to": " – "}.get(p.get("join"), ", "))
         out.append(s)
     return "".join(out)
 

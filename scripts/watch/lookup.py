@@ -12,7 +12,7 @@ from data_files import read_json, read_records
 from .common import fold, show_date
 from .matching import _norm, has_alias
 from .people import NAMES
-from .posts import STATUSES, days_left, load_grades, load_marks, load_register, search_keys, url_key
+from .posts import STATUSES, days_left, load_grades, load_marks, load_register, post_number, search_keys, url_key
 from .table import NOT_GRADED, failing_sources, files_key, heading, rows
 
 
@@ -72,7 +72,7 @@ def _professor(root: Path, path: Path, p: dict) -> str:
 
 
 def show(root: Path, query: str, today: date | None = None) -> str:
-    """The text for a post ID, a search key, a link, or a part of a name, a title, a university or a city."""
+    """The text for a post ID, a search key, a link, a site's number of the post, or a part of a name, a title, a university or a city."""
     warnings: list[str] = []
     posts, (all_rows, grades) = root / repo_paths.POSTS, _all_rows(root, today, warnings)
     wanted = fold(query.strip())
@@ -83,6 +83,8 @@ def show(root: Path, query: str, today: date | None = None) -> str:
         exact = [r for r in all_rows if url_key(r["url"]) == url_key(query.strip())]
         if not exact:
             return "No post in the table has this link. The table may have the post under another link, so search for its title too."
+    if not exact:  # the site's own number of the post, such as 365744
+        exact = [r for r in all_rows if wanted == post_number(r["url"]) or wanted in (fold(s.partition(":")[2]) for s in r["item"]["source_ids"])]
     if exact:
         return "\n\n".join([*warnings, *(_post(root, r, grades) for r in exact)])
     hits = [r for r in all_rows if any(wanted in fold(str(r[f] or "")) for f in ("title", "supervisor", "employer", "location")) or wanted in fold(r["item"]["title"])]

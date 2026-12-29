@@ -7,6 +7,7 @@ from __future__ import annotations
 import importlib
 from pathlib import Path
 from types import SimpleNamespace
+from urllib.parse import urlsplit
 
 
 def available() -> list[str]:
@@ -30,3 +31,11 @@ def load_sources(names: list[str]) -> list:
         except Exception as exc:  # noqa: BLE001 - one broken reader must not stop the others
             sources.append(_unloadable(name, f"{type(exc).__name__}: {exc}"))
     return sources
+
+
+def month_first(url: str | None) -> bool:
+    """True when the link belongs to a site that writes 02/01/2027 for 1 February (MONTH_FIRST_DATES in its reader)."""
+    host = urlsplit(url or "").netloc.lower()
+    addresses = lambda mod: [v for v in vars(mod).values() if isinstance(v, str) and v.startswith("https://")]
+    return bool(host) and any(getattr(mod, "MONTH_FIRST_DATES", False) and host in {urlsplit(a).netloc for a in addresses(mod)}
+                              for mod in load_sources(available()))

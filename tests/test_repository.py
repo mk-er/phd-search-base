@@ -49,19 +49,41 @@ class Problems(unittest.TestCase):
     """Collects every problem before it fails, so that one run shows them all."""
 
     def none(self, problems: list[str]) -> None:
-        self.assertEqual(problems, [], "\n" + "\n".join(problems[:40]))
+        shown = f"\n{len(problems)} problems" + (", the first 40:" if len(problems) > 40 else ":")
+        self.assertEqual(problems[:40], [], shown + "\n" + "\n".join(problems[:40]))
+
+
+def broken_links(path: Path, markdown: str) -> list[str]:
+    """What is wrong with the links of a document to files of the repository. A bracket without "." and "/" is no link, such as x[i](t)."""
+    problems = []
+    for quoted, plain in re.findall(r"\]\((?:<([^<>\n]*)>|((?:[^()\n]|\([^()\n]*\))+))\)", markdown):
+        target = quoted or re.sub(r"\s+[\"'].*[\"']$", "", plain)
+        if not target or not re.search(r"[./]", target) or re.match(r"[a-zA-Z][a-zA-Z+.-]*:|#", target):
+            continue
+        if not (path.parent / unquote(target.split("#")[0])).exists():
+            problems.append(f"the link {target} leads nowhere")
+        elif not quoted and " " in target:
+            problems.append(f"the link {target} has a space, so write it as <{target}>")
+    return problems
 
 
 class DocumentTests(Problems):
     def test_every_link_to_a_file_works(self):
-        """The person's own documents are left out, and so are brackets that are no link, such as x[i](t)."""
+        """The person's own documents are left out."""
         documents = [*GUIDES, *(p for p in (ROOT / "people").rglob("*.md") if "documents" not in p.parts), *(ROOT / "data").rglob("*.md")]
-        problems = []
-        for path in documents:
-            for target in re.findall(r"\]\(([^)\s]+)\)", text(path)):
-                if re.search(r"[./]", target) and not re.match(r"[a-z]+:|#", target) and not (path.parent / unquote(target.split("#")[0])).exists():
-                    problems.append(f"{path.relative_to(ROOT).as_posix()}: the link {target} leads nowhere")
-        self.none(problems)
+        self.none([f"{path.relative_to(ROOT).as_posix()}: {problem}" for path in documents for problem in broken_links(path, text(path))])
+
+    def test_the_link_check_knows_every_way_to_write_a_link(self):
+        """A path between < > can hold spaces and brackets. A path with a space and without < > is no link in Markdown."""
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "page.md"
+            (Path(tmp) / "my file (1).md").write_text("", encoding="utf-8")
+            (Path(tmp) / "plain.md").write_text("", encoding="utf-8")
+            good = '[a](plain.md) [b](plain.md#part) [c](<my file (1).md>) [d](my%20file%20(1).md) [e](https://example.org/x) [f](plain.md "Title") [g](#part)'
+            self.assertEqual(broken_links(page, good), [])
+            self.assertEqual(broken_links(page, "[a](gone.md) [b](<gone too.md>) [c](my file (1).md)"),
+                             ["the link gone.md leads nowhere", "the link gone too.md leads nowhere",
+                              "the link my file (1).md has a space, so write it as <my file (1).md>"])
 
     def test_every_path_in_a_guide_exists(self):
         """Paths with a placeholder, and files that only appear when they are needed, are left out."""

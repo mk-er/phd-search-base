@@ -29,6 +29,7 @@ Use only Python's standard library, so that the daily run needs no installation.
 
 - `parse_date` knows month names in English, Dutch, German, French, Danish, Norwegian and Swedish. Add others in `scripts/watch/common.py`.
 - It reads 03/04/2027 with the day first. For a site that writes the month first, call it with `month_first=True` and set `MONTH_FIRST_DATES = True`.
+- `extract_start` reads the expected start from the text of an advert. When it misses a wording, or takes another date for the start, add the sentence to `tests/test_start_dates.py`, change the rules in `scripts/watch/common.py`, and raise `START_READER` there by one. The next run then reads the starts of the open posts again, so that old mistakes do not stay.
 - Names and keywords are found as whole words between spaces. That does not work for Chinese or Japanese, so use the English text of the advert, or change `has_alias` in `scripts/watch/matching.py`.
 - Python's standard library cannot read PDF files. When the text of an advert is only in a PDF, give the link in the text, and take what the page says. The watch then matches by the title.
 - When a site answers 401 or 403, or asks for a login, do not work around it. Look for another public list of the same posts.

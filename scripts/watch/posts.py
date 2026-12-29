@@ -183,13 +183,33 @@ def find_duplicate(register: dict, person: str, stub: Stub, universities_of=lamb
 
 # ---------------------------------------------------------------- posts found by deep searches
 
+# Parameters that only say where a click came from, or in which language the page is shown.
+_NOT_THE_POST = re.compile(r"(?:utm_\w+|fbclid|gclid|msclkid|mc_[ce]id|trk|trackingid|_ga|lang|language|locale)=", re.I)
+# Where job sites write the number of a post: after "job", "vacancies" or "stilling" in the path, as "...-j2966.html" at WU, as
+# "jobID:12345" at Varbi, or as a parameter. A year is not a number of a post.
+_ID = r"((?!20\d\d(?:[/?]|$))\d{4,}|[0-9a-f]{8}-[0-9a-f-]{27})"
+_POST_NUMBER = re.compile(rf"/(?:jobs?|vacanc(?:y|ies)|vacatures?|stilling|lediga-jobb)/(?:[^/?]+/)*?{_ID}(?=[/?]|$)|"
+                          r"-j(\d+)\.html|/jobid:(\d+)|[?&](?:jobofferid|projectid|jobid|vacancyid)=([\w-]+)", re.I)
+
+
+def post_number(url: str | None) -> str:
+    """The number that the site gave the post, as it stands in the link, or an empty string."""
+    m = _POST_NUMBER.search(re.sub(r"#.*$", "", url or "", flags=re.S))
+    return next(filter(None, m.groups()), "").lower() if m else ""
+
+
 def url_key(url: str | None) -> str:
-    """The URL without its scheme, "www.", a jump mark such as #apply, and the final slash, so that a link that was
-    copied by hand still matches. On some sites the part after # names the post (#/job/2 or #!job), and then it stays."""
-    u = re.sub(r"#(?![/!]).*$", "", (url or "").strip(), flags=re.S)
+    """What a link says about the post, for comparing links that people copied, that a source adapter gave, or that belong to another
+    language of the same page. It is the site and the site's number of the post. A link without such a number counts as a whole,
+    without its scheme, "www.", fragment, final slash and the parameters that do not name the post."""
+    u = re.sub(r"#(?![/!]).*$", "", (url or "").strip(), flags=re.S)  # after #/ or #! some sites name the post
     u = re.sub(r"^https?://(www\.)?", "", u, flags=re.I)
     host, sep, rest = u.partition("/")
-    return (host.lower() + sep + rest).rstrip("/")
+    if number := post_number("/" + rest):
+        return f"{host.lower()} {number}"
+    path, _, query = rest.partition("?")
+    query = "&".join(p for p in query.split("&") if p and not _NOT_THE_POST.match(p))
+    return (host.lower() + sep + path).rstrip("/") + ("?" + query if query else "")
 
 
 # ---------------------------------------------------------------- sort dates

@@ -1,5 +1,6 @@
 .venv/
 __pycache__/
+.DS_Store
 .pytest_cache/
 
 # Working folders of helper agents (guides/work-with-helpers.md)

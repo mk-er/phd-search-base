@@ -54,7 +54,7 @@ The watch is a small program without AI. Once a day it reads the job sites, comp
 
 1. **Watch list.** The regions with the status "watched", their universities and cities, the professors there with a fit of 3 or better, and the keywords of each person. When a region, a professor or a keyword changes, the next run reads the open adverts again.
 2. **Matching.** A post goes into a person's table when it names one of those professors, when it is in a department that fits, or when its text holds enough keywords (`scripts/watch/matching.py`).
-3. **Same post twice.** The same advert on two sites becomes one row.
+3. **Same post twice.** The same advert on two sites becomes one row. Two links belong to one post when they have the same site and the same number of the post, also when the language or the end of the link differs (`url_key` in `scripts/watch/posts.py`).
 4. **Deadlines.** When the list of a site shows that a deadline moved, the table follows. Some sites show no dates in their list. So check the live advert before you tell a person that a post is closed.
 5. **Limits of time.** A site gets at most 10 minutes for each run, and all together 40. What is left is read the next day. So the first days can bring posts little by little.
 6. **Problems.** A site that cannot be read never stops the others. It is named by `python scripts/phd_search.py status`, on the page, and in `data/watch/runs.jsonl`.

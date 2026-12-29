@@ -68,6 +68,46 @@ class StartDateTests(unittest.TestCase):
         self.assertEqual(self.start(euraxess), "1 January 2027")
         self.assertIsNone(extract_start("Entry date: : \n Job Reference Number: : \n 38200-2026-002208"))
 
+    def test_starts_in_other_words(self):
+        cases = {
+            "The start date of this position is 01-MAR-2027 and you will be based in The Hague.": "1 March 2027",
+            "Start: September 2027. Earlier or later start dates may be possible.": "September 2027",
+            "The position is limited to 4 years for 40 hours/week. Expected start: January 2027.": "January 2027",
+            "A graduate student will carry out doctoral studies in management, starting preferably in January or February 2027 (or later).":
+                "preferably January or February 2027",
+            "Eine Stelle als Universitätsassistent_in (Prae-Doc), voraussichtlich ab Januar 2027 (30 Wochenstunden)": "January 2027",
+            "All three positions are full-time, start on 1 September 2027 and run for 36 months.": "1 September 2027",
+            "All positions must start no later than August 16th, 2027.": "no later than 16 August 2027",
+            "The anticipated start is around August 2027, with the exact date to be agreed.": "August 2027, by agreement",
+            "The position is located in Espoo, Finland, and starts on 28 January 2027or as agreed.": "28 January 2027 or by agreement",
+            "Preferred starting date: February – March 2027.": "February – March 2027",
+            "The position is available from January 2027.": "January 2027",
+            "The anticipated start date is between 1 April 2027 and 1 May 2027.": "1 April – 1 May 2027",
+            "The start date is between 1 December and 1 February 2027.": "1 December 2026 – 1 February 2027",
+            "Start date: December or January 2027.": "December 2026 or January 2027",
+            "Starting date by agreement, but latest May 1, 2027.": "by agreement, no later than 1 May 2027",
+        }
+        for text, want in cases.items():
+            self.assertEqual(self.start(text), want, text)
+
+    def test_other_things_that_begin_are_not_the_start_of_the_post(self):
+        for text in [
+            "The evaluation of candidates will begin immediately and continue until the position is filled.",
+            "We review applications every week, starting 8 January 2027.",
+            "Interviews are held online, starting on 15 January 2027.",
+            "The project is funded by the Research Council and starts in March 2027.",
+            "Start of the semester: March 2027",
+            "Bewerbungen sind voraussichtlich ab Januar 2027 möglich.",
+            "The position is available for candidates with a degree from 2027.",
+        ]:
+            self.assertIsNone(extract_start(text), text)
+
+    def test_the_link_says_in_which_order_a_site_writes_dates(self):
+        from watch.registry import month_first
+        for url, want in {"https://karriere.jku.at/hcm/jobexchange/showJobOfferDetail.do?jobOfferId=1": True, "https://jobs.univie.ac.at/job/x/1/": True,
+                          "https://www.uni-goettingen.de/en/644546.html?details=1": True, "https://liu.se/en/work-at-liu/vacancies/1": False, "": False}.items():
+            self.assertIs(month_first(url), want, url)
+
     def test_start_reviewing_is_not_a_start(self):
         # Aalto: the post itself states no start.
         self.assertIsNone(extract_start("We encourage you to apply early, as we will start reviewing candidates immediately. "

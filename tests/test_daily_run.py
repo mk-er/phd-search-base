@@ -6,7 +6,7 @@ from unittest import mock
 import repo_paths
 from base import DAY, RepositoryCase, advert, day, find, grade, source
 from watch import engine
-from watch.common import Stub
+from watch.common import START_READER, Stub
 from watch.saved_run import SavedSource
 
 HUB = "PhD candidate in bridge design"
@@ -251,6 +251,36 @@ class ChangedWatchListTests(RepositoryCase):
         self.write(repo_paths.SETTINGS, settings)
         self.assertEqual(self.run_day(site, on=day(1)), ["PhD candidate in glass towers"])  # and the known post is not added again
         self.assertEqual(self.run_day(site, on=day(2)), [])
+
+    def older_reader(self):
+        """The register and the state as a start reader of before left them, with a wrong start."""
+        register, state = self.read(repo_paths.WATCH + "/register.json"), self.read(repo_paths.WATCH + "/state.json")
+        for item in register["items"]:
+            item.update(start={"parts": [{"kind": "asap"}], "quote": "The evaluation will begin immediately."}, start_reader=START_READER - 1)
+        self.write(repo_paths.WATCH + "/register.json", register)
+        self.write(repo_paths.WATCH + "/state.json", {**state, "start_reader": START_READER - 1})
+
+    def test_a_better_start_reader_reads_the_starts_again(self):
+        site = source("site", [advert(1, HUB, "Sensors and steel. Start date: 1 March 2027."), advert(2, "PhD candidate in bridge design for railways", "Sensors and steel.")])
+        self.run_day(site)
+        self.finds(find("S-2027-01-11-001"))
+        self.write(repo_paths.POSTS + "/adverts/S-2027-01-11-001.txt", "Start date: 1 May 2027.")
+        self.run_day(site, on=day(1))
+        self.older_reader()
+        self.assertEqual(self.run_day(site, on=day(2)), [])  # no post is added a second time
+        starts = lambda: {i["title"]: i["start"] and i["start"]["parts"][0]["date"] for i in self.items}
+        want = {HUB: "2027-03-01", "PhD candidate in bridge design for railways": None, "PhD position on membrane proteins": "2027-05-01"}
+        self.assertEqual(starts(), want)
+        self.assertEqual({i["start_reader"] for i in self.items}, {START_READER})
+
+    def test_a_start_is_kept_when_the_saved_advert_does_not_name_it(self):
+        self.run_day(source("site", [advert(1, HUB, "Sensors and steel. Start date: 1 March 2027.")]))
+        self.write(repo_paths.POSTS + f"/adverts/{self.items[0]['id']}.txt", "A summary by an agent.")
+        register = self.read(repo_paths.WATCH + "/register.json")
+        register["items"][0].pop("start_reader")  # as before readers had a version
+        self.write(repo_paths.WATCH + "/register.json", register)
+        self.run_day(source("site", []), on=day(1))
+        self.assertEqual(self.items[0]["start"]["parts"][0]["date"], "2027-03-01")
 
     def test_a_post_that_one_person_has_is_offered_to_a_person_who_joins_later(self):
         settings = self.read(repo_paths.SETTINGS)

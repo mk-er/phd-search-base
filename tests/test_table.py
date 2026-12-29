@@ -9,6 +9,7 @@ from unittest import mock
 import phd_search
 import repo_paths
 from base import DAY, RepositoryCase, advert, day, find, grade, source
+from watch.posts import url_key
 from watch import engine, lookup, table
 
 KEY = "S-2027-01-11-001"
@@ -175,6 +176,33 @@ class ShowTests(TableCase):
                          "Ada: grade 4 to 5. \"Fun.\"", "Why it fits.", "Watches single proteins.", "Regions: ca-lakemouth"):
                 self.assertIn(part, out, query)
             self.assertNotIn("A-002", out)
+
+    def test_other_links_to_the_same_post_find_it(self):
+        register = self.read(f"{repo_paths.WATCH}/register.json")
+        next(i for i in register["items"] if i["id"] == "A-001")["url"] = "https://www.academictransfer.com/en/jobs/365744/phd-position-on-proteins/"
+        self.write(f"{repo_paths.WATCH}/register.json", register)
+        for query in ("https://www.academictransfer.com/nl/jobs/365744/phd-positie/", "https://www.academictransfer.com/en/jobs/365744/",
+                      "https://www.academictransfer.com/en/jobs/365744/phd-position-on-proteins/?utm_source=x", "365744"):
+            self.assertIn("# A-001:", self.show(query), query)
+        self.assertIn("No post in the table has this link", self.show("https://www.academictransfer.com/en/jobs/365745/"))
+        self.assertIn("Nothing found", self.show("365745"))
+
+    def test_which_links_belong_to_one_post(self):
+        same = [("https://jobs.wu.ac.at/Research-eng-j2966.html", "https://jobs.wu.ac.at/Forschung-deu-j2966.html"),
+                ("https://www.kuleuven.be/personeel/jobsite/jobs/60789281?lang=en", "https://www.kuleuven.be/personeel/jobsite/jobs/60789281"),
+                ("https://liu.se/en/work-at-liu/vacancies/30232", "https://liu.se/jobba-pa-liu/lediga-jobb/30232"),
+                ("https://careers.epfl.ch/job/Lausanne-PhD-2027/1458287074/", "https://careers.epfl.ch/job/x/1458287074/?locale=fr_FR"),
+                ("https://karriere.jku.at/a/showJobOfferDetail.do?jobOfferId=8a7ec363a2", "https://karriere.jku.at/a/showJobOfferDetail.do?j=&jobOfferId=8a7ec363a2"),
+                ("https://example.org/open-post?utm_source=x", "http://example.org/open-post/"),
+                ("https://example.org/open-post?id=3&lang=de", "https://example.org/open-post?id=3")]
+        same.append(("https://uu.varbi.com/en/what:job/jobID:779123/", "https://uu.varbi.com/what:job/jobID:779123/type:job/"))
+        other = [("https://jobs.tuwien.ac.at/Job/270011", "https://jobs.tuwien.ac.at/Job/270012"), ("https://a.org/jobs/365744", "https://b.org/jobs/365744"),
+                 ("https://example.org/jobs/2027/phd-a", "https://example.org/jobs/2027/phd-b"), ("https://example.org/post?id=3", "https://example.org/post?id=4"),
+                 ("https://example.org/#/job/2001", "https://example.org/#/job/2002")]
+        for a, b in same:
+            self.assertEqual(url_key(a), url_key(b))
+        for a, b in other:
+            self.assertNotEqual(url_key(a), url_key(b))
 
     def test_a_name_finds_posts_groups_and_professors(self):
         self.assertIn("# A-001", self.show("muller"))  # accents and capitals do not matter
